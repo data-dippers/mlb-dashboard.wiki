@@ -1,1 +1,1 @@
-Welcome to the korea-baseball wiki!
+여기는 홈입니다.
