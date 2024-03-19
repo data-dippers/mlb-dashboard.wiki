@@ -1,1 +1,0 @@
-[코딩하는펭귄](https://github.com/CoodingPenguin/) • [Sangwon Lee](https://github.com/14blacktea)
