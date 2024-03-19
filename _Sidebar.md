@@ -1,7 +1,7 @@
 ## [[MLB Dashboard|Home]]
 
 <details>
-<summary>💡 프로젝트</summary>
+<summary>🔎 리서치</summary>
 <div markdown="1">
 
 </div>
